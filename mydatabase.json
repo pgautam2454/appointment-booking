@@ -1,0 +1,64 @@
+{
+  "patients": [
+    {
+      "id": "4909",
+      "patientName": "pankaj",
+      "date": "2026-02-16",
+      "age": "25",
+      "doctorAssign": "Dr. Sukla",
+      "roomNo": "101",
+      "treatment": "knee Surgery"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "e281",
+      "doctorName": "Dr. Pankaj",
+      "department": "General Physician",
+      "specialist": "Routine check Up",
+      "img": {
+        "0": {}
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "id": "b0cd",
+      "patientName": "pankaj",
+      "date": "2026-02-18",
+      "time": "16:06",
+      "doctor": "hemant",
+      "treatment": "ENT"
+    },
+    {
+      "id": "68dd",
+      "patientName": "tushar",
+      "date": "2026-02-19",
+      "time": "14:41",
+      "doctor": "sharang",
+      "treatment": "spine"
+    }
+  ],
+  "departments": [],
+  "payments": [],
+  "inventory": [
+    {
+      "id": "ffd7",
+      "itemName": "Surgery glow",
+      "category": "PPE",
+      "img": {
+        "0": {}
+      },
+      "qty": "152"
+    },
+    {
+      "id": "7913",
+      "itemName": "Hand wash",
+      "category": "Sanitizer",
+      "qty": "25",
+      "img": {
+        "0": {}
+      }
+    }
+  ]
+}
